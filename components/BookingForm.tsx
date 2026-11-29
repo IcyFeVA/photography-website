@@ -82,7 +82,7 @@ const BookingForm: React.FC = () => {
         <div className="max-w-3xl mx-auto bg-surface border border-white/10 p-8 md:p-12 rounded-sm">
             <h2 className="font-serif text-3xl text-white mb-8 text-center">Request a Session</h2>
 
-            <form action="https://formspree.io/f/xqeeeqve" method="POST" className="space-y-8">
+            <form action="https://formspree.io/f/mqpqoree" method="POST" className="space-y-8">
 
                 {/* Contact Info */}
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
