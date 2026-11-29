@@ -51,7 +51,7 @@ const Footer: React.FC = () => {
           <div className="flex flex-col justify-end md:items-end space-y-8">
             <div className="text-left md:text-right space-y-2">
               <p className="text-xs font-sans uppercase tracking-widest text-muted">Home Studio Location</p>
-              <p className="text-white text-lg font-serif">North Delta, BC</p>
+              <p className="text-white text-lg font-serif">New Westminster (Columbia Station)</p>
               <p className="text-muted font-light">Serving the Greater Vancouver Area</p>
             </div>
             {/* 
