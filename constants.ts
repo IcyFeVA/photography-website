@@ -113,14 +113,14 @@ export const PORTFOLIO_COLUMNS = [
     //   aspectRatio: 'aspect-[4/3]',
     //   alt: 'Fashion forward editorial shot'
     // },
-
     {
-      id: '365',
-      src: '/img/download_isis_vlotman_web2.webp',
-      category: 'ACTRESS',
+      id: '8',
+      src: '/img/corey.webp',
+      category: 'Model / Artist',
       aspectRatio: 'aspect-[8/10]',
-      alt: 'Isis Vlotman Portrait'
+      alt: 'Artistic portrait'
     },
+
     {
       id: '1',
       src: '/img/front21.webp',
@@ -128,14 +128,14 @@ export const PORTFOLIO_COLUMNS = [
       aspectRatio: 'aspect-[4/3]',
       alt: 'Dramatic actor headshot in black and white'
     },
-
     {
-      id: '8',
-      src: '/img/front9.webp',
-      category: 'DANCER',
+      id: '365',
+      src: '/img/download_isis_vlotman_web2.webp',
+      category: 'ACTRESS',
       aspectRatio: 'aspect-[8/10]',
-      alt: 'Artistic portrait with shadow play'
+      alt: 'Isis Vlotman Portrait'
     },
+
 
 
 
